@@ -1,0 +1,5 @@
+hub LymphRegulome
+shortLabel LymphRegulome
+longLabel LymphRegulome Hub with BigWig, Hi-C and Methylation Tracks
+email salaheddine.ali@charite.de
+genomesFile genomes.txt

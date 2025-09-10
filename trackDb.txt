@@ -1,0 +1,150 @@
+# ── SuperTrack container ───────────────────────────────────────────────────────
+track LY1
+superTrack on show
+shortLabel LY1
+longLabel LY1 – histone marks, 4C, methylation and Hi-C
+visibility full
+
+# ── Histone marks (bigWig) ────────────────────────────────────────────────────
+track LY1_H3K27ac
+parent LY1 on
+shortLabel LY1 H3K27ac
+longLabel LY1 H3K27ac Histone Mark
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135b1772f74eec7cce9/display?to_ext=bigwig
+
+track LY1_H3K4me1
+parent LY1 on
+shortLabel LY1 H3K4me1
+longLabel LY1 H3K4me1 Histone Mark
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135fc43361e39411549/display?to_ext=bigwig
+
+track LY1_H3K4me3
+parent LY1 on
+shortLabel LY1 H3K4me3
+longLabel LY1 H3K4me3 Histone Mark
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135b50782d158d0009f/display?to_ext=bigwig
+
+track LY1_H3K36me3
+parent LY1 on
+shortLabel LY1 H3K36me3
+longLabel LY1 H3K36me3 Histone Mark
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135c3ab4713926d93b6/display?to_ext=bigwig
+
+track LY1_H3K27me3
+parent LY1 on
+shortLabel LY1 H3K27me3
+longLabel LY1 H3K27me3 Histone Mark
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a47213537ea16bba374c4d8/display?to_ext=bigwig
+
+track LY1_H3K9me3
+parent LY1 on
+shortLabel LY1 H3K9me3
+longLabel LY1 H3K9me3 Histone Mark
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135765cedecd1feae81/display?to_ext=bigwig
+
+track LY1_H3K9ac
+parent LY1 on
+shortLabel LY1 H3K9ac
+longLabel LY1 H3K9ac Histone Mark
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135de9b4699e50e57a6/display?to_ext=bigwig
+
+# ── 4C signals (bigWig) ───────────────────────────────────────────────────────
+track LY1_BCL2_4C
+parent LY1 on
+shortLabel LY1 BCL2 4C
+longLabel LY1 BCL2 4C-seq Viewpoint Signal
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135b5f8b1888c9cac84/display?to_ext=bigwig
+
+track LY1_HERV9_4C
+parent LY1 on
+shortLabel LY1 HERV9 4C
+longLabel LY1 HERV9 4C-seq Viewpoint Signal
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a4721352b5fd9c553eef7b8/display?to_ext=bigwig
+
+track LY1_MYC_4C
+parent LY1 on
+shortLabel LY1 MYC 4C
+longLabel LY1 MYC 4C-seq Viewpoint Signal
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135645fcb140341a7b6/display?to_ext=bigwig
+
+# ── HiPoreC Methylation (bigWig) ──────────────────────────────────────────────
+track LY1_HiPoreC_Methylation
+parent LY1 on
+shortLabel LY1 HiPoreC mC
+longLabel LY1 HiPoreC Methylation Signal
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135b1695a66ccbc6463/display?to_ext=bigwig
+
+# ── HiPoreC Hi-C (hic) ────────────────────────────────────────────────────────
+track LY1_HiPoreC_HiC
+parent LY1 on
+shortLabel LY1 HiPoreC Hi-C
+longLabel LY1 HiPoreC Hi-C Contact Matrix
+type hic
+visibility full
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a47213583ae8767c69ac825/display?to_ext=binary
