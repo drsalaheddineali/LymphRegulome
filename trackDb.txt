@@ -158,3 +158,70 @@ type hic
 visibility full
 bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135cbfdc8f9b0f0b383/display?to_ext=binary
 
+# ── CTCF ChIP-seq (bigWig) ────────────────────────────────────────────────────
+track LY1_CTCF
+parent LY1 on
+shortLabel LY1 CTCF
+longLabel LY1 CTCF ChIP-seq Signal
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a4721359c83bdb7f7ccfa0f/display?to_ext=bigwig
+
+
+# ── ATAC-seq (bigWig) ─────────────────────────────────────────────────────────
+
+track HBL1_ATAC
+parent LY1 on
+shortLabel HBL1 ATAC
+longLabel HBL1 ATAC-seq Accessibility
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a47213568491dedf4b6599c/display?to_ext=bigwig
+
+
+track LY1_ATAC_DMSO
+parent LY1 on
+shortLabel LY1 ATAC DMSO
+longLabel LY1 ATAC-seq DMSO Control
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135973c8b453eb521f4/display?to_ext=bigwig
+
+
+track LY1_ATAC_Ibrutinib_24h
+parent LY1 on
+shortLabel LY1 ATAC Ibru 24h
+longLabel LY1 ATAC-seq Ibrutinib 24h
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135850d05f3a4037860/display?to_ext=bigwig
+
+
+track LY1_ATAC_Ibrutinib_5d
+parent LY1 on
+shortLabel LY1 ATAC Ibru 5d
+longLabel LY1 ATAC-seq Ibrutinib 5 Days
+type bigWig
+visibility full
+autoScale on
+maxHeightPixels 64:32:16
+smoothingWindow 2
+windowingFunction maximum
+bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a4721356f94edd5001d5496/display?to_ext=bigwig
+
